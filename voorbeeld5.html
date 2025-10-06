@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <title>Voorbeeld 5 - Tabellen</title>
+    <link rel="stylesheet" href="stylesheet1.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        table {
+            border-collapse: collapse;
+            margin-bottom: 30px;
+            width: 80%;
+        }
+        th, td {
+            border: 1px solid #444;
+            padding: 8px 12px;
+            text-align: left;
+        }
+        caption {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        thead {
+            background-color: #e6e6e6;
+        }
+        tfoot {
+            background-color: #f5f5f5;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>Tabellen</h1>
+    <hr>
+
+    <h2>Simpele tabel</h2>
+    <table>
+        <caption>Tabel 1: Prijslijst</caption>
+        <thead>
+            <tr>
+                <th>Product</th>
+                <th>Prijs</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Cola</td>
+                <td>€2.50</td>
+            </tr>
+            <tr>
+                <td>Pintje</td>
+                <td>€2.30</td>
+            </tr>
+            <tr>
+                <td>
+                    Chips
+                    <ul>
+                        <li>Zout</li>
+                        <li>Paprika</li>
+                    </ul>
+                </td>
+                <td>€2.00</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>Complexe tabel met samengevoegde cellen</h2>
+    <p>Samengevoegde cellen in de kolommen:</p>
+
+    <table>
+        <thead>
+            <tr>
+                <th colspan="2">Drank</th>
+                <th>Prijs</th>
+                <th colspan="2">Snack</th>
+                <th>Prijs</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td colspan="2">Cola</td>
+                <td>€2.50</td>
+                <td colspan="2">Chips</td>
+                <td>€2.20</td>
+            </tr>
+            <tr>
+                <td rowspan="3" colspan="2">Drank</td>
+                <td>Pintje - €2.30</td>
+                <td colspan="2">Chocolade</td>
+                <td>€2.00</td>
+            </tr>
+            <tr>
+                <td>Koffie - €2.20</td>
+                <td colspan="2">Soep</td>
+                <td>€3.00</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <p>Samengevoegde cellen in rijen:</p>
+    <table>
+        <thead>
+            <tr>
+                <th>Product</th>
+                <th>Prijs</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>Cola</td><td>€2.50</td></tr>
+            <tr><td>Pintje</td><td>€2.30</td></tr>
+            <tr><td>Koffie</td><td>€2.00</td></tr>
+            <tr><td>Chips</td><td>€2.20</td></tr>
+            <tr><td>Chocolade</td><td>€2.00</td></tr>
+        </tbody>
+    </table>
+
+    <h2>Grote tabellen</h2>
+    <p>Beter structureren van de rijen:</p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Maand</th>
+                <th>Bezoeksaantal</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>Januari</td><td>1000</td></tr>
+            <tr><td>Februari</td><td>1000</td></tr>
+            <tr><td>Maart</td><td>1000</td></tr>
+            <tr><td>April</td><td>1000</td></tr>
+            <tr><td>Mei</td><td>1000</td></tr>
+            <tr><td>Juni</td><td>1000</td></tr>
+            <tr><td>Juli</td><td>2000</td></tr>
+            <tr><td>Augustus</td><td>2000</td></tr>
+            <tr><td>September</td><td>1000</td></tr>
+            <tr><td>Oktober</td><td>1000</td></tr>
+            <tr><td>November</td><td>1000</td></tr>
+            <tr><td>December</td><td>1000</td></tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td>Totaal</td>
+                <td>14.000</td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <h2>Kolommen groeperen</h2>
+    <p>Beter structureren van de kolommen:</p>
+
+    <table>
+        <colgroup>
+            <col span="2" style="background-color: #f0f8ff;">
+        </colgroup>
+        <colgroup>
+            <col span="3" style="background-color: #f9f9f9;">
+        </colgroup>
+        <thead>
+            <tr>
+                <th>Land</th>
+                <th>Stad</th>
+                <th>Juni</th>
+                <th>Juli</th>
+                <th>Augustus</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="2">België</td>
+                <td>Brussel</td>
+                <td>1234</td>
+                <td>4567</td>
+                <td>7890</td>
+            </tr>
+            <tr>
+                <td>Gent</td>
+                <td>1112</td>
+                <td>2221</td>
+                <td>8586</td>
+            </tr>
+            <tr>
+                <td>Italië</td>
+                <td>Rome</td>
+                <td>2222</td>
+                <td>2222</td>
+                <td>4444</td>
+            </tr>
+            <tr>
+                <td>Duitsland</td>
+                <td>Berlijn</td>
+                <td>5222</td>
+                <td>5555</td>
+                <td>5555</td>
+            </tr>
+            <tr>
+                <td>Frankrijk</td>
+                <td>Parijs</td>
+                <td>5555</td>
+                <td>6555</td>
+                <td>5552</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
